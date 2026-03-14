@@ -1,0 +1,10 @@
+.DS_Store
+.gradle/
+build/
+backend/build/
+frontend/dist/
+frontend/node_modules/
+frontend/coverage/
+backend/.kotlin/
+*.log
+
